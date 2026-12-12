@@ -1,0 +1,18 @@
+.fade-up {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes neonPulse {
+  0%, 100% { box-shadow: 0 0 12px rgba(0, 243, 255, 0.45); }
+  50% { box-shadow: 0 0 26px rgba(0, 243, 255, 0.85); }
+}
+
+.floating-wa {
+  animation: neonPulse 2.4s infinite ease-in-out;
+}

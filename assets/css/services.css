@@ -1,0 +1,32 @@
+.service-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-neon);
+  border-top: 3px solid var(--primary);
+  border-radius: var(--radius);
+  padding: 26px;
+  box-shadow: inset 0 0 20px rgba(0, 243, 255, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.service-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary);
+  box-shadow: 0 0 24px rgba(0, 243, 255, 0.28);
+}
+.service-card h3 { color: var(--primary); font-size: 1.1rem; margin-bottom: 10px; }
+
+.cta-strip {
+  margin-top: 52px;
+  background: linear-gradient(135deg, rgba(0, 136, 255, 0.18), rgba(3, 7, 18, 0.95));
+  border: 1px solid var(--primary);
+  color: var(--text-bright);
+  padding: 32px;
+  border-radius: var(--radius);
+  box-shadow: var(--glow-sm);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.cta-strip h3 { color: var(--primary); margin-bottom: 6px; }
+.cta-buttons { display: flex; gap: 14px; flex-wrap: wrap; }

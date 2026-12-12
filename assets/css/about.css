@@ -1,0 +1,15 @@
+.about-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px; align-items: start; }
+.about-grid h2 { color: var(--primary); margin-bottom: 14px; text-shadow: var(--glow-sm); }
+.about-grid p { margin-bottom: 14px; }
+.check-list { list-style: none; display: grid; gap: 10px; margin-top: 14px; }
+.check-list li::before { content: "▸ "; color: var(--primary); font-weight: 700; text-shadow: var(--glow-sm); }
+
+.about-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border-neon);
+  border-left: 4px solid var(--primary);
+  padding: 26px;
+  border-radius: var(--radius);
+  box-shadow: 0 0 20px rgba(0, 243, 255, 0.12);
+}
+.about-box h3 { color: var(--primary); margin-bottom: 14px; font-size: 1.05rem; }
