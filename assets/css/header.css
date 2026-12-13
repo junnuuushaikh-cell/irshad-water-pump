@@ -2,47 +2,100 @@
   background: #020617;
   border-bottom: 1px solid rgba(0, 243, 255, 0.2);
   color: #94a3b8;
-  font-size: 0.92rem;
-  padding: 8px 0;
+  font-size: 0.85rem;
+  padding: 6px 0;
 }
-.top-bar-inner { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
-.top-phones { display: flex; gap: 18px; }
-.top-phones a { color: var(--primary); font-weight: 700; text-shadow: var(--glow-sm); }
+.top-bar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.top-phones {
+  display: flex;
+  gap: 14px;
+}
+.top-phones a {
+  color: var(--primary);
+  font-weight: 700;
+  text-shadow: var(--glow-sm);
+}
 
 .site-header {
-  position: sticky; top: 0; z-index: 50;
-  background: rgba(3, 7, 18, 0.88);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--border-neon);
-  box-shadow: 0 4px 24px rgba(0, 243, 255, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(3, 7, 18, 0.92);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--primary);
+  box-shadow: 0 4px 24px rgba(0, 243, 255, 0.16);
 }
-.header-inner { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; }
 
-.brand { display: flex; align-items: center; gap: 12px; }
-.brand img { height: 42px; width: auto; filter: drop-shadow(0 0 8px rgba(0, 243, 255, 0.6)); }
-.brand-text { display: flex; flex-direction: column; line-height: 1.2; }
-.brand-text strong { font-size: 1.05rem; color: var(--primary); text-shadow: 0 0 12px rgba(0, 243, 255, 0.55); }
-.brand-text span { font-size: 0.78rem; letter-spacing: 0.16em; color: #94a3b8; }
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0;
+}
 
-.main-nav { display: flex; align-items: center; gap: 22px; }
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+.brand img {
+  height: 38px;
+  width: auto;
+  filter: drop-shadow(0 0 8px rgba(0, 243, 255, 0.6));
+}
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+.brand-text strong {
+  font-size: 1rem;
+  color: var(--primary);
+  text-shadow: 0 0 12px rgba(0, 243, 255, 0.55);
+}
+.brand-text span {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  color: #94a3b8;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
 .main-nav a {
   color: var(--text-bright);
-  font-family: 'Orbitron', sans-serif;
-  font-size: 0.82rem;
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.06em;
+  white-space: nowrap;
+  padding: 6px 8px;
+  border-radius: 4px;
 }
-.main-nav a.active, .main-nav a:hover { color: var(--primary); text-shadow: var(--glow-sm); }
-.main-nav a.btn { color: #020617; text-shadow: none; }
+.main-nav a.active,
+.main-nav a:hover {
+  color: var(--primary);
+  background: rgba(0, 243, 255, 0.1);
+  text-shadow: var(--glow-sm);
+}
+.main-nav a.btn {
+  color: #020617;
+  text-shadow: none;
+  padding: 8px 14px;
+}
 
+/* Hamburger button hide kar diya taaki menu hamesha upar dikhe */
 .nav-toggle {
   display: none;
-  background: rgba(0, 243, 255, 0.08);
-  color: var(--primary);
-  border: 1px solid var(--primary);
-  border-radius: 4px;
-  padding: 6px 12px;
-  font-size: 1.3rem;
-  cursor: pointer;
-  box-shadow: var(--glow-sm);
 }
